@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dp72rxae86my2"]
+
+[ext_resource type="Script" uid="uid://c6igjwtyqb5v5" path="res://mods/gif_folder/gifs/chudasscuntass.gd" id="1_u6mwi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3vrfn"]
+
+[node name="Chudasscuntass" type="RigidBody2D" unique_id=240247405]
+script = ExtResource("1_u6mwi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1845232496]
+shape = SubResource("RectangleShape2D_3vrfn")

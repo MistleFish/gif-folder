@@ -1,0 +1,9 @@
+{
+	"id": "gif_folder",
+	"packs":[
+		{
+			"path":"gif_folder.pck",
+			"override":true
+		}
+	]
+}

@@ -1,0 +1,12 @@
+:gif_folder:
+	:name:
+		Gif Folder
+	:description:
+		Spawns a random gif. does 1 damage cus its stupid
+	:label:
+		Folder of gifs
+	:max_charge:
+		0
+	:charge_category:
+		very_common
+	

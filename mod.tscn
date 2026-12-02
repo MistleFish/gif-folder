@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c7r4fegri0hx1"]
+
+[ext_resource type="Script" uid="uid://eavkfouxe6v8" path="res://mods/gif_folder/mod.gd" id="1_ifh1l"]
+
+[node name="Mod" type="Node" unique_id=1030106460]
+script = ExtResource("1_ifh1l")
