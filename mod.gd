@@ -2,6 +2,10 @@ extends Mod
 
 class_name GifFolderMod
 
+#REALLY IMPORTANT NOTES HERE:
+#1: you NEED to add values to your strings for it to not crash.
+#(an example for that is in the strings/spell.txt path. the formatting should be easy to understand.)
+
 #to register spells you really SHOULD add the callback. since add_spells_to_category cannot be run beforehand....
 func register_callbacks(helper: CallbackHelper) -> void:
 	helper.add_callback(
