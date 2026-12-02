@@ -37,7 +37,7 @@ func _register_spells() -> void:
 		]
 	}
 	#no idea what the default value is for this or what 2.0 means (maybe chance for getting???)
-	var stupidItemsesPoolChange: Dictionary[string, int] = {
+	var stupidItemsesPoolChange: Dictionary[string, float] = {
 		"gif_folder:gif_folder" = 2.0
 	}
 	#THIS ISNT IN THE SLIGHTEST PROBABL Y VALID im 
